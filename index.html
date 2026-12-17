@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b0b0b" />
+    <meta name="description" content="Portfólio" />
+    <title>Portfólio</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/crescent-moon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#home">VF<span></span></a>
+
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav class="main-nav">
+        <a href="#home">[01] INÍCIO</a>
+        <a href="#works">[02] PROJETOS</a>
+        <a href="#stack">[03] TECNOLOGIAS</a>
+        <a href="#inspirations">[04] REFERÊNCIAS</a>
+        <a href="#about">[05] SOBRE</a>
+      </nav>
+
+      <a class="header-contact" href="#contact">CONTATO.EXE ↗</a>
+    </header>
+
+    <main>
+      <!-- HOME -->
+      <section class="hero" id="home">
+        <video class="hero-video" autoplay muted loop playsinline>
+          <source
+            src="https://meu-portfolio-vihari2.vercel.app/video/video10.mp4"
+            type="video/mp4"
+          />
+        </video>
+
+        <div class="hero-shade"></div>
+
+        <div class="hero-content">
+          <p class="crown">☾</p>
+
+          <h1>VITORIA</h1>
+
+          <p class="hero-role">DESIGN <i>×</i> DESENVOLVIMENTO</p>
+
+          <p class="hero-copy">
+            Entre design, programação e um monte de ideias, gosto de explorar
+            possibilidades e transformar criatividade em coisas reais. Estou
+            sempre aprendendo, experimentando e construindo algo novo.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-red" href="#works">VER PROJETOS ↗</a>
+            <a
+              class="button button-outline"
+              href="/assets/CV_VitóriaFreitas.pdf"
+              target="_blank"
+              >CV / CURRÍCULO ↓</a
+            >
+          </div>
+
+          <div class="social-links">
+            <a href="https://github.com/vihari2" target="_blank">GH</a>
+            <a href="https://www.linkedin.com/" target="_blank">in</a>
+            <a href="https://www.behance.net/arifreitas" target="_blank">Be</a>
+            <a href="mailto:vitoriafmq@gmail.com">✉</a>
+          </div>
+        </div>
+
+        <a class="scroll-cue" href="#works">ROLE PARA EXPLORAR ↓</a>
+      </section>
+
+      <!-- PROJETOS -->
+      <section class="section works-section" id="works">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">// 01 — TRABALHOS SELECIONADOS</p>
+            <h2>
+              MEUS <span>PROJETOS <span class="heading-icon">✧</span></span>
+            </h2>
+          </div>
+
+          <p class="section-intro">
+            Uma seleção de projetos de design, desenvolvimento e experimentos
+            pessoais.
+          </p>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card">
+            <div class="work-image image-output">
+              <span class="image-label">TAROT O JOGO</span>
+
+              <div class="poster-type">
+                <img src="/assets/Tarot.png" />
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span>JOGO</span><span>JAVASCRIPT</span><span>WEB</span>
+            </div>
+
+            <h3>Sortear 4 cartas aleatórias do baralho de Tarot</h3>
+            <p>
+              Projeto de um jogo interativo de Tarot, onde o usuário pode
+              "tirar" quatro cartas aleatórias e revelar seus significados.
+            </p>
+            <a
+              class="card-link"
+              href="https://github.com/vihari2/TAROT-o-jogo"
+              target="_blank"
+              >VER PROJETO ↗</a
+            >
+          </article>
+          <article class="work-card">
+            <div class="work-image image-output">
+
+              <div class="poster-type">
+                <img src="/assets/conectime.png" />
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span>WEB</span><span>FULL STACK</span><span>GESTÃO</span>
+            </div>
+
+            <h3>Agendamento de Reuniões</h3>
+            <p>
+             Aplicação web para organizar reuniões. O organizador cria uma reunião e convida pessoas por e-mail. Cada convidado acessa um link exclusivo para informar sua disponibilidade, e o organizador escolhe o horário.
+            </p>
+            <a
+              class="card-link"
+              href="https://github.com/vihari2/Conectime"
+              target="_blank"
+              >VER PROJETO ↗</a
+            >
+          </article>
+          <article class="work-card">
+            <div class="work-image image-output">
+
+              <div class="poster-type">
+                <img src="/assets/comunidadebugado.png" />
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span>BACK-END</span><span>API REST</span><span>PYTHON</span>
+            </div>
+
+            <h3>Eventos da Comunidade Bugado</h3>
+            <p>
+              API REST em Python (FastAPI) que concentra toda a logica de negocio da agenda de eventos, usando o Supabase apenas como Postgres (conexao direta), Auth (JWT) e Storage.
+            </p>
+            <a
+              class="card-link"
+              href="https://github.com/cafebugado/eventosBackend"
+              target="_blank"
+              >VER PROJETO ↗</a
+            >
+          </article>
+           <article class="work-card">
+            <div class="work-image image-output">
+
+              <div class="poster-type">
+                <img src="/assets/clinica.png" />
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span>WEB DESIGN</span><span>UI/UX</span><span>CLINICA</span>
+            </div>
+
+            <h3>Clinica Médica</h3>
+            <p>
+              Projeto de redesign do site de uma clínica médica, com foco em melhorar a experiência do usuário e a estética visual.
+            </p>
+            <a
+              class="card-link"
+              href="https://www.behance.net/gallery/225910035/Dental-Clinic-Website-Clinica-Opera-design"
+              target="_blank"
+              >VER PROJETO ↗</a
+            >
+          </article>
+          <article class="work-card">
+            <div class="work-image image-output">
+
+              <div class="poster-type">
+                <img src="/assets/entrerios.png" />
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span>WEB DESIGN</span><span>UI/UX</span><span>LANDING PAGE</span>
+            </div>
+
+            <h3>Landing Page - Entre Rios</h3>
+            <p>
+              Projeto de landing page para a empresa Entre Rios, com foco em apresentar seus serviços e atrair novos clientes.
+            </p>
+            <a
+              class="card-link"
+              href="https://www.behance.net/gallery/230156417/Landingpage-Ervateira-entre-Rios-design"
+              target="_blank"
+              >VER PROJETO ↗</a
+            >
+          </article>
+        </div>
+        <div class="all-projects">
+          <a
+            href="https://github.com/vihari2"
+            target="_blank"
+            class="button button-outline"
+          >
+            VER TODOS OS PROJETOS ↗
+          </a>
+        </div>
+        <p class="wall-note">
+          MAIS PROJETOS, EXPERIMENTOS E COISAS EM CONSTRUÇÃO — CONTINUE
+          EXPLORANDO.
+        </p>
+      </section>
+
+      <!-- TECH STACK -->
+      <section class="section stack-section" id="stack">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">// 02 — FERRAMENTAS</p>
+            <h2>
+              HARD <span>SKILLS <span class="heading-icon">☾</span></span>
+            </h2>
+          </div>
+
+          <p class="section-intro">
+            Ferramentas que uso para transformar ideias em experiências
+            digitais.
+          </p>
+        </div>
+
+        <div class="stack-groups">
+          <div class="stack-group">
+            <h3>DESENVOLVIMENTO</h3>
+            <div class="stack-list">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              <span>Python</span><span>Java</span><span>Spring Boot</span
+              ><span>Git</span>
+            </div>
+          </div>
+
+          <div class="stack-group">
+            <h3>DESIGN & FERRAMENTAS</h3>
+            <div class="stack-list">
+              <span>Figma</span><span>Photoshop</span><span>WordPress</span>
+              <span>Elementor</span><span>WooCommerce</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="certifications-section" id="certificacoes">
+        <div class="section-header">
+          <p class="section-kicker">// 04 — FORMAÇÃO COMPLEMENTAR</p>
+          <h2>
+              MINHAS <span>CERTIFICAÇÕES <span class="heading-icon">✧</span>
+            </h2>
+        </div>
+
+        <div class="certifications-carousel">
+          <button
+            class="carousel-button carousel-button-prev cert-carousel-prev"
+            type="button"
+            aria-label="Certificados anteriores"
+            aria-controls="certifications-grid"
+          >
+            <span aria-hidden="true"></span>
+          </button>
+
+          <div class="certifications-grid" id="certifications-grid">
+          <article class="cert-card">
+            <span class="cert-number">01</span>
+            <div class="cert-info">
+              <span class="cert-category">DESENVOLVIMENTO WEB</span>
+              <h3>HTML & CSS</h3>
+              <p>Origamid · 2023</p>
+            </div>
+            <a href="#" target="_blank" class="cert-link">
+              VER CERTIFICADO ↗
+            </a>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-number">02</span>
+            <div class="cert-info">
+              <span class="cert-category">PROGRAMAÇÃO</span>
+              <h3>JavaScript</h3>
+              <p>Udemy · 2022</p>
+            </div>
+            <a href="#" target="_blank" class="cert-link">
+              VER CERTIFICADO ↗
+            </a>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-number">03</span>
+            <div class="cert-info">
+              <span class="cert-category">DESIGN</span>
+              <h3>Figma</h3>
+              <p>Udemy · 2024</p>
+            </div>
+            <a href="#" target="_blank" class="cert-link">
+              VER CERTIFICADO ↗
+            </a>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-number">04</span>
+            <div class="cert-info">
+              <span class="cert-category">CRIATIVIDADE</span>
+              <h3>Design Thinking</h3>
+              <p>TIC em Trilhas · 2024</p>
+            </div>
+            <a href="#" target="_blank" class="cert-link">
+              VER CERTIFICADO ↗
+            </a>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-number">05</span>
+            <div class="cert-info">
+              <span class="cert-category">ANÁLISE DE DADOS</span>
+              <h3>Power BI Fundamentals</h3>
+              <p>Educadados · 2026</p>
+            </div>
+            <a href="#" target="_blank" class="cert-link">
+              VER CERTIFICADO ↗
+            </a>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-number">06</span>
+            <div class="cert-info">
+              <span class="cert-category">PRODUTIVIDADE</span>
+              <h3>Excel Intermediário ao Avançado</h3>
+              <p>Santander · 2026</p>
+            </div>
+            <a href="#" target="_blank" class="cert-link">
+              VER CERTIFICADO ↗
+            </a>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-number">07</span>
+            <div class="cert-info">
+              <span class="cert-category">IDIOMAS</span>
+              <h3>EF SET English Certificate</h3>
+              <p>EF SET · B2 · 2026</p>
+            </div>
+            <a href="#" target="_blank" class="cert-link">
+              VER CERTIFICADO ↗
+            </a>
+          </article>
+          </div>
+
+          <button
+            class="carousel-button carousel-button-next cert-carousel-next"
+            type="button"
+            aria-label="Próximos certificados"
+            aria-controls="certifications-grid"
+          >
+            <span aria-hidden="true"></span>
+          </button>
+        </div>
+      </section>
+
+      <!-- REFERÊNCIAS -->
+      <section class="section inspiration-section" id="inspirations">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">// 03 — ACERVO PESSOAL</p>
+            <h2>
+              COISAS QUE ME
+              <span>MOVEM <span class="heading-icon">✧</span></span>
+            </h2>
+          </div>
+
+          <p class="section-intro">
+            Um pouco de tudo que faz parte do meu universo: filmes, séries,
+            jogos e outras obsessões.
+          </p>
+        </div>
+
+        <div class="inspiration-carousel">
+          <button
+            class="carousel-button carousel-button-prev"
+            type="button"
+            aria-label="Referências anteriores"
+            aria-controls="inspiration-grid"
+          >
+            <span aria-hidden="true"></span>
+          </button>
+
+          <div class="inspiration-grid" id="inspiration-grid">
+            <article class="inspiration-card">
+              <div class="inspo-art matrix">
+                <img src="/assets/1.jpg" />
+              </div>
+            </article>
+
+            <article class="inspiration-card">
+              <div class="inspo-art hackers">
+                <img src="/assets/2.jpg" />
+              </div>
+            </article>
+
+            <article class="inspiration-card">
+              <div class="inspo-art ghost">
+                <img src="/assets/3.jpg" />
+              </div>
+            </article>
+
+            <article class="inspiration-card">
+              <div class="inspo-art resident">
+                <img src="/assets/4.jpg" />
+              </div>
+            </article>
+
+            <article class="inspiration-card">
+              <div class="inspo-art tomb">
+                <img src="/assets/5.jpg" />
+              </div>
+            </article>
+
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/6.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/7.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/8.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/9.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/10.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/11.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/12.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/13.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/14.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/15.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/16.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/17.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/18.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/19.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/20.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/21.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/22.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/23.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/24.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/25.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/26.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/27.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/28.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/29.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/30.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/31.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/33.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/34.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/35.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/36.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/37.jpg" />
+              </div>
+            </article>
+            <article class="inspiration-card">
+              <div class="inspo-art sims">
+                <img src="/assets/38.jpg" />
+              </div>
+            </article>
+          </div>
+
+          <button
+            class="carousel-button carousel-button-next"
+            type="button"
+            aria-label="Próximas referências"
+            aria-controls="inspiration-grid"
+          >
+            <span aria-hidden="true"></span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ABOUT ME -->
+      <section class="section about-section" id="about">
+        <div class="about-photo-wrap">
+          <span class="photo-sticker">SOU EU ↘</span>
+          <img class="about-photo" src="assets/me.jpeg" alt="Foto de Vitoria" />
+          <span class="photo-ring"></span>
+        </div>
+
+        <div class="about-copy">
+          <p class="section-kicker">// 04 — QUEM ESTÁ POR TRÁS</p>
+          <h2>
+            SOBRE <span>MIM <span class="heading-icon">☾</span></span>
+          </h2>
+
+          <p>
+            Sou estudante de Tecnologia em Análise e Desenvolvimento de Sistemas
+            e transito entre design e programação. Gosto de criar interfaces,
+            explorar ideias e construir coisas para a web.
+          </p>
+
+          <p>
+            Este espaço reúne projetos, experimentos e referências que me
+            inspiram a continuar criando.
+          </p>
+          <span>♾️</span>
+          <span>🏳️‍🌈</span>
+        </div>
+
+        <div class="about-side">
+          <p>LOCALIZAÇÃO<br /><strong>CURITIBA, BR</strong></p>
+          <p>
+            INTERESSES<br /><strong>DESIGN · CÓDIGO · MÚSICA · JOGOS</strong>
+          </p>
+          <p>MODO ATUAL<br /><strong>SEMPRE APRENDENDO_</strong></p>
+        </div>
+      </section>
+
+      <!-- CONTATO -->
+      <section class="contact-section" id="contact">
+        <p class="section-kicker">// 05 — TEM UM PROJETO OU UMA IDEIA?</p>
+        <h2>VAMOS<br /><span>CONVERSAR?</span></h2>
+        <a class="button button-red" href="mailto:vitoriafmq@gmail.com"
+          >ENTRE EM CONTATO ↗</a
+        >
+        <p class="contact-foot">
+          Estou aberta a oportunidades freelance, projetos colaborativos e novas
+          conexões profissionais. Seja para trocar experiências, compartilhar
+          ideias ou desenvolver algo em conjunto,
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#home">VF<span></span></a>
+      <a href="#home">VOLTAR AO TOPO ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
