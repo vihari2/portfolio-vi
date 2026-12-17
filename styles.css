@@ -1034,11 +1034,14 @@ footer > a:last-child {
 
 .cert-card {
   position: relative;
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  min-height: 145px;
-  padding: 25px;
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
+  align-items: start;
+  column-gap: 14px;
+  row-gap: 16px;
+  min-height: 165px;
+  padding: 22px;
   background: #111;
   border: 1px solid var(--line);
   transition: border-color 0.3s ease,
@@ -1066,7 +1069,8 @@ footer > a:last-child {
 /* INFO */
 
 .cert-info {
-  flex: 1;
+  grid-column: 2;
+  min-height: 88px;
   min-width: 0;
 }
 
@@ -1081,10 +1085,10 @@ footer > a:last-child {
 
 .cert-info h3 {
   color: #f5f2eb;
-  font-size: 17px;
+  font-size: 16px;
   font-weight: 700;
   margin: 0 0 8px;
-  line-height: 1.4;
+  line-height: 1.35;
 }
 
 .cert-info p {
@@ -1097,6 +1101,8 @@ footer > a:last-child {
 /* LINK */
 
 .cert-link {
+  grid-column: 2;
+  justify-self: start;
   color: #00A878;
   font-family: "DM Mono", monospace;
   font-size: 9px;
@@ -1132,8 +1138,8 @@ footer > a:last-child {
   }
 
   .cert-card {
-    padding: 22px 18px;
-    gap: 14px;
+    padding: 20px 16px;
+    column-gap: 10px;
   }
 
   .cert-info h3 {
@@ -1146,11 +1152,7 @@ footer > a:last-child {
 }
 
 @media (max-width: 420px) {
-  .cert-card {
-    flex-wrap: wrap;
-  }
-
   .cert-link {
-    margin-left: 34px;
+    grid-column: 2;
   }
 }
