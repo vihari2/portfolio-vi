@@ -704,8 +704,16 @@ footer > a:last-child {
   }
   .inspiration-grid {
     --carousel-gap: 18px;
-    grid-auto-columns: calc((100% - var(--carousel-gap)) / 2);
-    grid-template-rows: repeat(2, auto);
+    grid-auto-columns: 72%;
+    grid-template-rows: auto;
+    padding-inline: 14%;
+    scroll-padding-inline: 14%;
+  }
+  .inspiration-card {
+    scroll-snap-align: center;
+  }
+  .poster-type img {
+    object-position: center !important;
   }
   .about-section {
     grid-template-columns: 1fr;
