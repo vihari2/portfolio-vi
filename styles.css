@@ -971,7 +971,7 @@ footer > a:last-child {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: left top;
+  object-position: center;
   display: block;
 }
 
@@ -1141,7 +1141,7 @@ footer > a:last-child {
 
   .certifications-grid {
     --carousel-gap: 18px;
-    grid-auto-columns: calc((100% - var(--carousel-gap)) / 2);
+    grid-auto-columns: 100%;
   }
 
   .cert-carousel-prev {
